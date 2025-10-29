@@ -1,0 +1,26 @@
+// const obj = new xor();
+// const res = obj.xorCipher("Hello", "5");
+// console.log("Encrypted:", res);
+// const res2 = obj.xorCipher(res, "5");
+// console.log("Decrypted:", res2);
+
+
+// // const obj = new tripplrdes();
+// // const res = obj.tripleDESEncrypt("hello", "2", "AudioWorkletNode", "3");
+// // console.log("Encrypted:", res);
+// // const re = obj.tripleDESDecrypt("hello", "2", "AudioWorkletNode", "3");
+// // console.log("Decrypted:", re);
+
+
+/ const obj = new RSA();
+// const res = obj.rsaencrypt("darshan");
+// console.log("Encrypted:", res);
+// const res2 = obj.rsadecrypt(res);
+// console.log("Decrypted:", res2);
+
+
+// // // const obj = new aes256();
+// // // const a = obj.aes256Encrypt("Hello", "5");
+// // // const b = obj.aes256Decrypt("1c1d1e1f", "5");
+// // // console.log("Encrypted message is ", a);
+// // // console.log("Decrypted message is ", b);
